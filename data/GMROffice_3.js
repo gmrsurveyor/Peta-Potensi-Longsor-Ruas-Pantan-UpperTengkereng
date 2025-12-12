@@ -1,0 +1,1 @@
+var json_GMROffice_3 = {"type":"FeatureCollection","name":"GMROffice_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Alamat":"GMR Office"},"geometry":{"type":"Point","coordinates":[97.205002815593531,4.150800144973997]}}]}
